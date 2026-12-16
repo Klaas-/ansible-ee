@@ -27,16 +27,14 @@ dependencies:
     collections:
     - name: ansible.posix
     - name: ansible.utils
-    - name: azure.azcollection
     - name: awx.awx
+    - name: azure.azcollection
     - name: community.dns
     - name: community.general
     - name: community.vmware
+    - name: ctrliq.ascender
     - name: kubevirt.core
     - name: servicenow.itsm
-    # newer versions are not yet working for awx
-    - name: infra.controller_configuration
-      version: "<3.0.0"
 
 additional_build_steps:
   prepend_base:

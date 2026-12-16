@@ -30,6 +30,7 @@ dependencies:
     - name: awx.awx
     - name: community.dns
     - name: community.general
+    - name: ctrliq.ascender
 
 additional_build_steps:
   prepend_base:
